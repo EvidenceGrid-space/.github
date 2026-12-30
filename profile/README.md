@@ -39,4 +39,5 @@ Read more in [responsible-ai](https://github.com/evidencegrid-space/responsible-
 ## Links
 - Website: [evidencegrid.space](https://evidencegrid.space)
 - LinkedIn: [Evidencegrid](https://www.linkedin.com/company/evidencegrid-space)
+- X: [@evidence_grid](https://x.com/evidence_grid)
 - Email: contact@evidencegrid.space
